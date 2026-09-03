@@ -1,11 +1,231 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>My Personal Site</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <!-- Add your HTML content here -->
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thomas Martin | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website for Thomas Martin, a web development student showcasing projects, skills, and experience."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <div class="brand">Thomas Martin</div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#hero">Home</a>
+          <a href="#bio">Bio</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="eyebrow">Web Developer in Training</p>
+            <h1>Creating clean, useful websites for the web.</h1>
+            <p class="lead">
+              I am a student learning front-end web development and building a
+              portfolio of projects that combine design, usability, and code.
+            </p>
+
+            <div class="hero-buttons">
+              <a class="button primary" href="#experience">View Experience</a>
+              <a class="button secondary" href="#bio">About Me</a>
+            </div>
+
+            <ul class="mini-stats" aria-label="Quick facts">
+              <li><strong>2+</strong><span>Projects</span></li>
+              <li><strong>1</strong><span>Focus area</span></li>
+              <li><strong>100%</strong><span>Curious</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card" aria-label="Profile card">
+            <div class="profile-circle">AC</div>
+            <div class="profile-info">
+              <h2>Thomas Martin</h2>
+              <p>Student Developer</p>
+            </div>
+
+            <div class="profile-details">
+              <p><span>Location:</span> Cincinnati, OH</p>
+              <p><span>Email:</span> lilgamelvr42@gmail.com</p>
+              <p><span>Focus:</span> HTML, CSS, UI Design, JavaScript, Python,</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bio Section -->
+      <section class="bio section-spacing" id="bio">
+        <div class="container section-header">
+          <p class="eyebrow">Bio</p>
+          <h2>Learning by building real projects.</h2>
+        </div>
+
+        <div class="container bio-layout">
+          <div class="bio-text">
+            <p>
+              I am currently studying web development and learning how to design
+              and build websites that are clear, responsive, and enjoyable to use.
+            </p>
+            <p>
+              I enjoy turning ideas into simple digital experiences, whether that
+              means creating a landing page, improving website layout, or learning
+              how code and design work together.
+            </p>
+          </div>
+
+          <aside class="bio-aside">
+            <h3>Quick Facts</h3>
+            <ul>
+              <li>Interested in front-end development</li>
+              <li>Enjoys clean design and user-friendly layouts</li>
+              <li>Learning HTML, CSS, and responsive design</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="skills section-spacing" id="skills">
+        <div class="container section-header">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and topics I am learning.</h2>
+        </div>
+
+        <div class="container skill-list">
+          <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Structuring content and building accessible page layouts.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Styling pages, spacing elements, and creating visual hierarchy.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Responsive Design</h3>
+            <p>Making pages work well across mobile and desktop screens.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>UI Design</h3>
+            <p>Creating clean interfaces with readable typography and balance.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Git & GitHub</h3>
+            <p>Tracking work and sharing projects in a professional workflow.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Problem Solving</h3>
+            <p>Debugging issues and learning through trial, testing, and revision.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Adding interactivity and dynamic behavior to web pages.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Python</h3>
+            <p>Building programs and learning programming fundamentals.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="experience section-spacing" id="experience">
+        <div class="container section-header">
+          <p class="eyebrow">Experience</p>
+          <h2>My current learning journey.</h2>
+        </div>
+
+        <div class="container experience-list">
+          <article class="experience-item">
+            <div class="timeline-dot"></div>
+            <div class="experience-content">
+              <p class="experience-date">2026</p>
+              <h3>Web Development Student</h3>
+              <p>
+                Building my knowledge of HTML, CSS, design principles, and
+                professional portfolio presentation.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <div class="timeline-dot"></div>
+            <div class="experience-content">
+              <p class="experience-date">2025</p>
+              <h3>Course Projects</h3>
+              <p>
+                Creating small websites and practice exercises to strengthen both
+                design choices and technical understanding.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <div class="timeline-dot"></div>
+            <div class="experience-content">
+              <p class="experience-date">Future</p>
+              <h3>Portfolio Growth</h3>
+              <p>
+                Developing stronger projects and practical experience in front-end
+                design, accessibility, and user experience.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact section-spacing" id="contact">
+        <div class="container section-header">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s connect.</h2>
+        </div>
+
+        <div class="container contact-box">
+          <div class="contact-card">
+            <p>
+              I am always interested in learning, collaboration, and creative
+              web projects. Feel free to reach out.
+            </p>
+
+            <ul class="contact-list">
+              <li><strong>Email:</strong> lilgamelvr42@gmail.com</li>
+              <li><strong>Location:</strong> Cincinnati, OH</li>
+              <li><strong>GitHub:</strong> github.com/lilgamelvr</li>
+            </ul>
+          </div>
+
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:lilgamelvr42@gmail.com">Email Me</a>
+            <a class="button secondary" href="https://github.com/lilgamelvr" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Thomas Martin</p>
+        <a href="#hero">Back to top</a>
+      </div>
+    </footer>
+  </body>
 </html>
