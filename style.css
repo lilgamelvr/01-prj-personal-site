@@ -327,6 +327,58 @@ h1 {
   margin-bottom: 0;
 }
 
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.project-card {
+  flex: 1 1 320px;
+  max-width: 520px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.project-category {
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.project-card p:not(.project-category) {
+  color: var(--muted);
+}
+
+.project-card .button {
+  margin-top: 8px;
+}
+
+.hobby-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.hobby-card {
+  flex: 1 1 180px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px 22px;
+  box-shadow: var(--shadow);
+}
+
+.hobby-card p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
 .experience-list {
   position: relative;
   padding-left: 24px;
